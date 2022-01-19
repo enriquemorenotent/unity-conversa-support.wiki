@@ -138,5 +138,3 @@ Special mention has the `HandleUserEvent` method. In the case, we simply show a 
 ## Wrapping up
 
 As you can see, the API is not really complicated at all. Integrating it with your system is probably going to be as complicated, as your own game's system is. Think carefully when you build your system what is the best way to hook things up, and you should not have any problem integrating Conversa within your game.
-
-For more information and question, please visit the [Discord server](https://discord.gg/QxFtarMZdw).
