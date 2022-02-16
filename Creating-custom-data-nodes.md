@@ -29,6 +29,16 @@ public static class GameData
 }
 ```
 
+## Bootstrap the code
+
+Conversa offers a simple mechanism to bootstrap the creation of new nodes. Inside the "Project" tab, right click inside the folder were you want to store your custom nodes, and select the menu "Create > Conversa > Create custom node > Event node".
+
+A new folder will appear, waiting for a name to be given. In this casee we will call it "SizeMessage". Once done, inside the folder there will be 3 files created:
+
+- Node file
+- Nodeview file
+- Menu modifier file
+
 ## Set up the runtime node
 
 Now that we have defined a "stats system", and we know how to access it, let's begin building a custom node.
