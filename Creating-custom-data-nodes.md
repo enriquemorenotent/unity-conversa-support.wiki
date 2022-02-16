@@ -226,5 +226,3 @@ adding our node to the graph
 ## Let's test it out
 
 With this, all that is left is right click on the graph, and see our node at work!
-
-![Usage](/images/custom-data-node-usage.png "Node usage")
