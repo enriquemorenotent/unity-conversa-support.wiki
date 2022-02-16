@@ -18,14 +18,14 @@ using Conversa.Runtime.Interfaces;
 
 namespace MyGame
 {
-	public class MessageEvent : IConversationEvent
+	public class SizeMessageEvent : IConversationEvent
 	{
 		public string Actor { get; }
 		public string Message { get; }
 		public int Size { get; }
 		public Action Advance { get; }
 
-		public MessageEvent(string actor, string message, int size, Action advance)
+		public SizeMessageEvent(string actor, string message, int size, Action advance)
 		{
 			Actor = actor;
 			Message = message;
