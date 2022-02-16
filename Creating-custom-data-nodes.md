@@ -201,45 +201,18 @@ That is all there is to it! Our node view is defined
 
 ## Adding a node through the menu
 
-There is only one detail left. When we want to add an instance of your new node type, we need to add it inside the "Add node" menu from our editor. To do this
-we will create a new static method.
+There is only one detail left. When we want to add an instance of your new node type, we need to add it inside the "Add node" menu from our editor. This should be done autoamtically inside the Menu node modifier class added in the Editor folder.
 
 ```cs
-public class StatsComparisonNodeView : BaseNodeView<StatsComparisonNode>
+[NodeMenuModifier(3)]
+private static void ModifyMenu(NodeMenuTree tree, Conversation conversation)
 {
-	protected override string Title => "Stats comparison";
+    tree.AddGroup("Custom nodes");
+    tree.AddNode<StatsComparisonNodeView>("Compare Stat", 2);
 
-	public StatsComparisonNodeView(Conversation conversation) : base(new StatsComparisonNode(), conversation)
-	{
-	}
-
-	public StatsComparisonNodeView(StatsComparisonNode data, Conversation conversation) : base(data, conversation)
-	{
-	}
-
-	protected override void SetBody()
-	{
-		var statField = new EnumField(Data.statType);
-		statField.RegisterValueChangedCallback(e => { Data.statType = (StatType)e.newValue; });
-		bodyContainer.Add(statField);
-
-		var comparisonField = new EnumField(Data.comparison);
-		comparisonField.RegisterValueChangedCallback(e => { Data.comparison = (Comparison)e.newValue; });
-		bodyContainer.Add(comparisonField);
-	}
-
-	[NodeMenuModifier(3)]
-	private static void ModifyMenu(NodeMenuTree tree, Conversation conversation)
-	{
-		tree.AddGroup("Custom nodes");
-		tree.AddNode<StatsComparisonNodeView>("Compare Stat", 2);
-	}
-}
 ```
 
-We have added the method `ModifyMenu` at the end of the class. Notice that this method can be called **however you want**, and can be placed **wherever you want**,
-inside your code base. In this case we have included it inside `StatsComparisonNodeView` because it makes sense, but you could add it anywhere else, as long
-as it is inside an "Editor" folder.
+Notice that this method can be called **however you want**, and can be placed **wherever you want**, inside your code base. 
 
 The only 2 conditions for this method to work are:
 -  Make it static.
