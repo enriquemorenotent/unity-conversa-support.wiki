@@ -33,7 +33,7 @@ public static class GameData
 
 Conversa offers a simple mechanism to bootstrap the creation of new nodes. Inside the "Project" tab, right click inside the folder were you want to store your custom nodes, and select the menu "Create > Conversa > Create custom node > Data node".
 
-A new folder will appear, waiting for a name to be given. In this casee we will call it "SizeMessage". Once done, inside the folder there will be 3 files created:
+A new folder will appear, waiting for a name to be given. In this casee we will call it "StatsComparison". Once done, inside the folder there will be 3 files created:
 
 - Node file
 - Nodeview file
