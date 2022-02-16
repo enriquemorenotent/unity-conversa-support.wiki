@@ -4,11 +4,21 @@ Event nodes are the ones that trigger an action, when the flow of the conversati
 
 Conversa offers by default a "Message node". This is used to declare messages that the actors in the conversation communicate. These nodes is composed of 2 fields: Actor and Message.
 
-But now, let's imagine that our messaging system is more complex than that. We also want to add third field, in where we will define the font size of the message. That way some messages will come across as screams, while others might come across as whispers.
+But now, let's imagine that our messaging system is more complex than that. We also want to add third field, in where we will define the font size of the message. That way some messages will come across as screams, while others might come across as whispers. We will call this the **Size Messade Node**
+
+## Bootstrap the code
+
+Conversa offers a simple mechanism to bootstrap the creation of new nodes. Inside the "Project" tab, right click inside the folder were you want to store your custom nodes, and select the menu "Create > Conversa > Create custom node > Event node".
+
+A new folder will appear, waiting for a name to be given. In this casee we will call it "SizeMessage". Once done, inside the folder there will be 3 files created:
+
+- Event file
+- Node file
+- Nodeview file
 
 ## Set a new event
 
-Event nodes might sometimes (though not necessarily always) fire events that might be captured by the developer. For instance, the "Message node" fires a "MessageEvent" that the developer will probably use to update the game's UI.
+Event nodes might sometimes (though not necessarily always) fire events that might be captured by the game code. For instance, the "Message node" fires a "MessageEvent" that the developer will probably use to update the game's UI.
 
 In this case, we will have to define a new event, that will enclose all the data our new node requests:
 
