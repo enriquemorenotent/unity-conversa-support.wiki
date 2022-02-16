@@ -15,6 +15,7 @@ A new folder will appear, waiting for a name to be given. In this casee we will 
 - Event file
 - Node file
 - Nodeview file
+- Menu modifier file
 
 ## Set a new event
 
