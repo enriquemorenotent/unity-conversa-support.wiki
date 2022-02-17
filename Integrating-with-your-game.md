@@ -107,7 +107,7 @@ Now let's see how we can handle each one of those events.
 		uiController.ShowMessage(e.Actor, e.Message, () => e.Advance());
 	}
 
-	private void HandleChoice(ChoiceEvent e) =>
+	private void HandleChoice(ChoiceEvent e)
 	{
 		uiController.ShowChoice(e.Actor, e.Message, e.Options);	
 	}
