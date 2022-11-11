@@ -1,10 +1,10 @@
 # Explaining Conversa graph nodes
 
-## Types of graphs
-
 Let's explain a little how the Conversa graph works.
 
 When working with node graphs, there are usually 2 types:
+
+## Types of graphs
 
 ### State machines
 
