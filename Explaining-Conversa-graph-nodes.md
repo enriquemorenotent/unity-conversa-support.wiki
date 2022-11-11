@@ -2,9 +2,9 @@
 
 Let's explain a little how the Conversa graph works.
 
-When working with node graphs, there are usually 2 types:
-
 ## Types of graphs
+
+When working with node graphs, there are usually 2 types:
 
 ### State machines
 
