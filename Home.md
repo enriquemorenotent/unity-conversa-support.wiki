@@ -6,4 +6,3 @@ Documentation
 * [Explaining Conversa graphs](https://github.com/enriquemorenotent/unity-conversa-support/wiki/Explaining-Conversa-graph-nodes)
 * [Create custom event nodes](https://github.com/enriquemorenotent/unity-conversa-support/wiki/Create-custom-event-nodes)
 * [Creating custom data nodes](https://github.com/enriquemorenotent/unity-conversa-support/wiki/Creating-custom-data-nodes)
-* [Using Actor assets](https://github.com/enriquemorenotent/unity-conversa-support/wiki/Using-Actor-assets-within-your-conversation)
