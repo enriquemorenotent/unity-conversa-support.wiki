@@ -177,8 +177,8 @@ Now we will build the main body of the node view. Conversa uses UIElements to bu
             sizeField.isDelayed = true;
 
             bodyContainer.Add(actorField);
-            bodyContainer.Add(actorField);
-            bodyContainer.Add(actorField);
+            bodyContainer.Add(messageField);
+            bodyContainer.Add(sizeField);
         }
 ```
 
