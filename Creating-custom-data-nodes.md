@@ -140,7 +140,9 @@ Then we will compare if the result value matches the type `T` requested when the
 With that, our node is done, and it would be working. But we want to be able to modify it and set it up inside our graph editor, so we need to prepare
 its "node view".
 
-First we will create a class called `StatsComparisonNodeView` that will be used to display our node in the graph. **VERY IMPORTANT:** You need to
+First we will create a class called `StatsComparisonNodeView` that will be used to display our node in the graph.
+
+> **VERY IMPORTANT:** You need to
 create this class inside a folder called `Editor`. This is a Unity requirement, when we write code that will run only inside the editor, and not
 the final build of our game.
 
