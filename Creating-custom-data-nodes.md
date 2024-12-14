@@ -104,7 +104,7 @@ public class StatsComparisonNode : BaseNode, IValueNode
 
 	public T GetValue<T>(string portGuid, Conversation conversation)
 	{
-		if (portGuid == "out") return default;
+		if (portGuid != "out") return default;
 
 		var statValue = statType == StatType.HP ? GameData.stats.hp : GameData.stats.mp;
 		var compareValue = conversation.GetConnectedValueTo<float>(this, "in");
