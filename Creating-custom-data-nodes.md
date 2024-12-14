@@ -41,7 +41,7 @@ A new folder will appear, waiting for a name to be given. In this casee we will 
 
 ## Set up the runtime node
 
-Now that we have defined a "stats system", and we know how to access it, let's begin building a custom node.
+We know how to access our "stats system" from anywhere in the codebase, so let's begin building the custom node.
 
 We will create a node that will take as input one of the player's stats (either HP or MP) and a int value from another node.
 The node will compare if the selected stat is either "Greater than", "Equals" or "Less than" the other value. The ouptut for
